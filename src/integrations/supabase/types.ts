@@ -1407,6 +1407,10 @@ export type Database = {
       }
     }
     Functions: {
+      can_access_authority_report: {
+        Args: { _category: string }
+        Returns: boolean
+      }
       check_rate_limit: {
         Args: { _action: string; _max_events: number; _window_seconds: number }
         Returns: boolean
@@ -1488,6 +1492,7 @@ export type Database = {
           isSetofReturn: true
         }
       }
+      get_my_authority_institution: { Args: never; Returns: string }
       get_public_cleanliness_stats: {
         Args: never
         Returns: {
@@ -1542,6 +1547,10 @@ export type Database = {
       track_boutique_visit: {
         Args: { _boutique_id: string }
         Returns: undefined
+      }
+      update_authority_signalement_status: {
+        Args: { _new_status: string; _signalement_id: string }
+        Returns: Json
       }
     }
     Enums: {

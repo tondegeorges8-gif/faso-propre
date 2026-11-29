@@ -34,6 +34,7 @@ export const APP_CONFIG = {
       description: "Profil utilisateur, fidélité et paramètres."
     },
     { name: "Historique", path: "/reports", description: "Historique et suivi des signalements." },
+    { name: "Espace Autorités / Agents", path: "/autorites", description: "Accès sécurisé des services publics à leurs signalements, filtres et changements de statut." },
     // Ajoute tes futurs onglets/sections simplement ici en respectant le format :
     // { name: "Nom", path: "/chemin", description: "Ce que ça fait" }
   ]

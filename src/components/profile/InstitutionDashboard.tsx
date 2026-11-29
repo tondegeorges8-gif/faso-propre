@@ -80,10 +80,10 @@
  
    const updateStatus = async (signalementId: string, newStatus: string) => {
      try {
-       const { error } = await supabase
-         .from('signalements')
-         .update({ status: newStatus })
-         .eq('id', signalementId);
+      const { error } = await supabase.rpc('update_authority_signalement_status', {
+        _signalement_id: signalementId,
+        _new_status: newStatus,
+      });
  
        if (error) throw error;
 

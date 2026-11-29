@@ -38,6 +38,9 @@ import NotFound from "./pages/NotFound";
 import Admin from "./pages/Admin";
 import AdminLogin from "./pages/AdminLogin";
 import AdminGuard from "@/components/auth/AdminGuard";
+import AuthorityGuard from "@/components/auth/AuthorityGuard";
+import AuthorityLogin from "./pages/AuthorityLogin";
+import AuthorityDashboard from "./pages/AuthorityDashboard";
 
 const queryClient = new QueryClient();
 
@@ -63,6 +66,8 @@ const App = () => (
             <Route path="/collector" element={<CollectorDashboard />} />
             <Route path="/admin" element={<AdminGuard><Admin /></AdminGuard>} />
             <Route path="/admin/connexion" element={<AdminLogin />} />
+            <Route path="/autorites" element={<AuthorityLogin />} />
+            <Route path="/autorites/tableau-de-bord" element={<AuthorityGuard><AuthorityDashboard /></AuthorityGuard>} />
             <Route path="/founder" element={<AdminGuard><FounderDashboard /></AdminGuard>} />
             <Route path="/loyalty" element={<LoyaltyPage />} />
             <Route path="/sponsors" element={<AdminGuard><SponsorsAdmin /></AdminGuard>} />

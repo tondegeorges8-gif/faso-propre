@@ -4,7 +4,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { REPORT_CATEGORIES } from '@/data/burkinaFaso';
-import { ArrowRight, Shield, MapPin, Phone, Users } from 'lucide-react';
+import { ArrowRight, Shield, MapPin, Phone, Users, Building2 } from 'lucide-react';
 const logo = '/logo.png';
 
 const Index: React.FC = () => {
@@ -192,6 +192,15 @@ const Index: React.FC = () => {
           <p className="text-sm opacity-70">
             © 2024 Faso Propre - Plateforme citoyenne du Burkina Faso
           </p>
+          <Button
+            variant="ghost"
+            size="sm"
+            className="mt-4 text-background hover:bg-background/10 hover:text-background"
+            onClick={() => navigate('/autorites')}
+          >
+            <Building2 size={15} className="mr-2" />
+            Espace Autorités / Agents
+          </Button>
           <div className="flex items-center justify-center gap-4 mt-4 text-xs opacity-50">
             <span>🔒 HTTPS</span>
             <span>🛡️ AES-256</span>

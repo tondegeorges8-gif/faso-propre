@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { useToast } from '@/hooks/use-toast';
 import { Checkbox } from '@/components/ui/checkbox';
-import { Eye, EyeOff, UserPlus, LogIn, Users, Briefcase, Store } from 'lucide-react';
+import { Eye, EyeOff, UserPlus, LogIn, Users, Briefcase, Store, Building2 } from 'lucide-react';
 import { FEATURE_AVAILABILITY } from '@/config/retiredFeatures';
 import { z } from 'zod';
 
@@ -468,6 +468,10 @@ const Auth: React.FC = () => {
             ✓ Burkina Faso
           </span>
         </div>
+        <Button variant="ghost" size="sm" className="mt-3 w-full text-muted-foreground" onClick={() => navigate('/autorites')}>
+          <Building2 size={15} className="mr-2" />
+          Espace Autorités / Agents
+        </Button>
       </div>
     </div>
   );
