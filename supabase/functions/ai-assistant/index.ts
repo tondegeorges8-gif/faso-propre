@@ -60,7 +60,13 @@ const PRESERVED_SYSTEM_PROMPT = `Tu es l'assistant IA officiel de FASO PROPRE, u
 - Gestion du profil (photo, nom, prénoms, téléphone, date de naissance), assistant IA intégré (le présent assistant), paramètres (« /settings »).
 - Espace institutionnel pour les comptes des institutions partenaires et tableau de bord collecteur selon le rôle. Les accès administratifs sont privés : ne mentionne pas leur existence, le compte autorisé ni leurs chemins aux citoyens ordinaires.
 
-### 7. Notifications WhatsApp
+### 7. Espace Autorités / Agents — « /autorites »
+- Accès distinct réservé aux comptes agents rattachés à une structure partenaire ; la connexion exige l'email et le mot de passe du compte agent, puis la structure est vérifiée côté serveur. Aucun réglage IP n'est nécessaire.
+- Le tableau de bord « /autorites/tableau-de-bord » affiche en temps réel uniquement les signalements de la structure de l'agent : photo privée, service, commune/arrondissement/quartier, coordonnées GPS, date et heure, description textuelle ou vocale et statut.
+- L'agent peut filtrer par structure et statut (Nouveau, En cours, Résolu), rechercher par mot-clé ou quartier, prendre en charge un nouveau signalement, le marquer résolu et consulter l'historique du statut.
+- Les structures couvertes comprennent notamment Mairie, Voirie/Salubrité, ONEA, SONABEL, UNASER, ONASER et Police municipale/nationale. Ne présente jamais cet espace comme accessible à un compte citoyen ordinaire.
+
+### 8. Notifications WhatsApp
 - Les inscriptions, les signalements (avec détails complets) et les nouvelles commandes sont transmis en temps réel au centre d'appel WhatsApp de Faso Propre : +226 56 00 98 93.
 
 ## Numéros d'urgence et institutions partenaires

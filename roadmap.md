@@ -1,10 +1,11 @@
 # Roadmap
 
 ## Espace Autorités / Agents
-- [ ] Ajouter l’accès dédié `/autorites` et protéger le tableau de bord par une vérification serveur du rôle et de la structure.
-- [ ] Afficher les signalements de la structure avec médias privés, service, lieu, GPS, date, description et statut.
-- [ ] Ajouter filtres par structure et statut, recherche, gestion du statut et actualisation en temps réel.
-- [ ] Tester les filtres, les refus d’accès et le parcours réel d’un agent rattaché à une structure.
+- [x] Ajouter l’accès dédié `/autorites` et protéger le tableau de bord par une vérification serveur du rôle et de la structure.
+- [x] Afficher les signalements de la structure avec médias privés, service, lieu, GPS, date, description et statut.
+- [x] Ajouter filtres par structure et statut, recherche, gestion du statut et actualisation en temps réel.
+- [x] Tester les filtres, les refus d’accès et le tableau de bord (37 tests réussis, compilation et affichage mobile de la connexion vérifiés).
+- [ ] Vérifier la connexion avec un vrai compte agent — création d’un compte de test non autorisée et aucun compte agent rattaché à une structure actuellement.
 
 ## Confidentialité des données et fichiers
 - [x] Supprimer les accès universels, limiter les données et fichiers aux propriétaires authentifiés et vérifier les accès directs et indirects (12 tests réels réussis, profil connecté vérifié, aucun droit anonyme ni règle publique).
