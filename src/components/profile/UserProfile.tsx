@@ -5,6 +5,8 @@ import { useAuth } from '@/contexts/AuthContext';
 import ProfilePhotoUpload from './ProfilePhotoUpload';
 import AIAssistant from './AIAssistant';
 import PersonalInfoForm from './PersonalInfoForm';
+import ProfileHistory from './ProfileHistory';
+import AboutFasoPropre from './AboutFasoPropre';
 import CitizenBadgeCard from '@/components/loyalty/CitizenBadgeCard';
 import { Calendar, Edit } from 'lucide-react';
  import { useNavigate } from 'react-router-dom';
@@ -77,6 +79,10 @@ import { Calendar, Edit } from 'lucide-react';
 
         {/* Citizen Badges */}
         <CitizenBadgeCard />
+
+        <ProfileHistory />
+
+        <AboutFasoPropre />
 
         {/* AI Assistant */}
         <AIAssistant />
