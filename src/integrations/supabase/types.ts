@@ -36,6 +36,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           article_id?: string | null
@@ -109,6 +110,7 @@ export type Database = {
           updated_at: string
           ville: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           contenu: string
@@ -161,6 +163,7 @@ export type Database = {
           ville: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           boosted_until?: string | null
           categorie: string
@@ -229,10 +232,11 @@ export type Database = {
           troc_contre: string | null
           type_annonce: string
           updated_at: string
-          variants: Json
+          variants: NonNullable<Json>
           views_count: number
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           boosted_until?: string | null
           boutique_id: string
@@ -252,7 +256,7 @@ export type Database = {
           troc_contre?: string | null
           type_annonce?: string
           updated_at?: string
-          variants?: Json
+          variants?: NonNullable<Json>
           views_count?: number
           visibility?: string
         }
@@ -275,7 +279,7 @@ export type Database = {
           troc_contre?: string | null
           type_annonce?: string
           updated_at?: string
-          variants?: Json
+          variants?: NonNullable<Json>
           views_count?: number
           visibility?: string
         }
@@ -300,6 +304,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           commentaire?: string | null
           created_at?: string
@@ -354,6 +359,7 @@ export type Database = {
           visits_count: number
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           adresse?: string | null
           categorie: string
@@ -429,6 +435,7 @@ export type Database = {
           variant_label: string | null
           variant_prix: number | null
         }
+        ComputedFields: never
         Insert: {
           article_id: string
           created_at?: string
@@ -470,6 +477,7 @@ export type Database = {
           seller_id: string
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           buyer_id: string
           context_id?: string | null
@@ -504,6 +512,7 @@ export type Database = {
           withdrawal_phone: string | null
           withdrawal_status: string | null
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -541,6 +550,7 @@ export type Database = {
           sponsor_id: string | null
           stock_quantity: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -586,6 +596,7 @@ export type Database = {
           transaction_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -632,6 +643,7 @@ export type Database = {
           is_read: boolean
           sender_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -669,6 +681,7 @@ export type Database = {
           quantity: number
           variant_label: string | null
         }
+        ComputedFields: never
         Insert: {
           article_id?: string | null
           created_at?: string
@@ -728,6 +741,7 @@ export type Database = {
           total_amount: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           boutique_id?: string | null
           buyer_id: string
@@ -801,6 +815,7 @@ export type Database = {
           user_id: string
           ville: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           cnib_url?: string | null
@@ -865,6 +880,7 @@ export type Database = {
           ville: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -922,6 +938,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -964,6 +981,7 @@ export type Database = {
           titre: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           boutique_id?: string | null
           created_at?: string
@@ -1011,6 +1029,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -1032,6 +1051,7 @@ export type Database = {
           signalement_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1063,6 +1083,7 @@ export type Database = {
           old_status: string | null
           signalement_id: string
         }
+        ComputedFields: never
         Insert: {
           changed_by?: string | null
           created_at?: string
@@ -1122,6 +1143,7 @@ export type Database = {
           user_id: string
           ville: string
         }
+        ComputedFields: never
         Insert: {
           adresse?: string | null
           arrondissement?: string | null
@@ -1215,6 +1237,7 @@ export type Database = {
           target_institutions: string[] | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           action_label?: string | null
           action_url?: string | null
@@ -1278,6 +1301,7 @@ export type Database = {
           role: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           advantage?: string | null
           category: string
@@ -1322,6 +1346,7 @@ export type Database = {
           longitude: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address: string
           created_at?: string
@@ -1352,6 +1377,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1379,6 +1405,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           institution?: string | null
@@ -1403,6 +1430,7 @@ export type Database = {
           total_inscriptions: number | null
           total_withdrawn: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
@@ -1481,7 +1509,7 @@ export type Database = {
           troc_contre: string | null
           type_annonce: string
           updated_at: string
-          variants: Json
+          variants: NonNullable<Json>
           views_count: number
           visibility: string
         }[]
@@ -1492,9 +1520,12 @@ export type Database = {
           isSetofReturn: true
         }
       }
-      get_my_authority_institution: { Args: never; Returns: string }
+      get_my_authority_institution: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       get_public_cleanliness_stats: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           pending: number
           resolved: number
@@ -1503,7 +1534,7 @@ export type Database = {
         }[]
       }
       get_public_signalement_pins: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           category: string
           created_at: string
@@ -1521,9 +1552,12 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_admin_entry_account: { Args: never; Returns: boolean }
-      is_app_admin: { Args: never; Returns: boolean }
-      is_founder: { Args: never; Returns: boolean }
+      is_admin_entry_account: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      is_app_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_founder: { Args: Record<PropertyKey, never>; Returns: boolean }
       submit_signalement: {
         Args: {
           _adresse: string
