@@ -3,7 +3,7 @@
  import { useAuth } from '@/contexts/AuthContext';
  import { useUserRole } from '@/hooks/useUserRole';
  import { Button } from '@/components/ui/button';
- import { LogOut, Settings } from 'lucide-react';
+ import { LogOut, Settings, ArrowLeft } from 'lucide-react';
  import BottomNavigation from '@/components/navigation/BottomNavigation';
  import UserProfile from '@/components/profile/UserProfile';
  import InstitutionDashboard from '@/components/profile/InstitutionDashboard';
@@ -50,6 +50,9 @@
          <div className="container mx-auto px-4 py-4">
            <div className="flex items-center justify-between">
              <div className="flex items-center gap-3">
+               <Button variant="ghost" size="icon" aria-label="Retour" className="text-primary-foreground hover:bg-primary-foreground/10 -ml-2" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate('/'))}>
+                 <ArrowLeft size={22} />
+               </Button>
                <div className="w-10 h-10 rounded-full bg-card overflow-hidden">
                  <img src={logo} alt="Faso Propre" className="w-full h-full object-cover" />
                </div>

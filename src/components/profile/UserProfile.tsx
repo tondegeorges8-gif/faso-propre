@@ -4,8 +4,9 @@ import { Button } from '@/components/ui/button';
 import { useAuth } from '@/contexts/AuthContext';
 import ProfilePhotoUpload from './ProfilePhotoUpload';
 import AIAssistant from './AIAssistant';
+import PersonalInfoForm from './PersonalInfoForm';
 import CitizenBadgeCard from '@/components/loyalty/CitizenBadgeCard';
-import { Phone, Mail, Calendar, Edit } from 'lucide-react';
+import { Calendar, Edit } from 'lucide-react';
  import { useNavigate } from 'react-router-dom';
  
  interface UserProfileProps {
@@ -41,44 +42,22 @@ import { Phone, Mail, Calendar, Edit } from 'lucide-react';
          </CardContent>
        </Card>
  
-       {/* Contact Info */}
+       <PersonalInfoForm />
+
        <Card className="shadow-card">
-         <CardHeader className="pb-2">
-           <CardTitle className="text-lg">Informations de contact</CardTitle>
-         </CardHeader>
-         <CardContent className="space-y-4">
-           <div className="flex items-center gap-3 p-3 rounded-lg bg-muted/50">
-             <Phone size={20} className="text-primary" />
-             <div>
-               <p className="text-sm text-muted-foreground">Téléphone</p>
-               <p className="font-medium">{profile.telephone}</p>
-             </div>
-           </div>
-           
-           <div className="flex items-center gap-3 p-3 rounded-lg bg-muted/50">
-             <Mail size={20} className="text-primary" />
-             <div>
-               <p className="text-sm text-muted-foreground">Email</p>
-               <p className="font-medium">{profile.email}</p>
-             </div>
-           </div>
- 
+         <CardContent className="pt-6">
            <div className="flex items-center gap-3 p-3 rounded-lg bg-muted/50">
              <Calendar size={20} className="text-primary" />
              <div>
                <p className="text-sm text-muted-foreground">Membre depuis</p>
                <p className="font-medium">
-                 {new Date(profile.created_at).toLocaleDateString('fr-FR', {
-                   day: 'numeric',
-                   month: 'long',
-                   year: 'numeric'
-                 })}
+                 {new Date(profile.created_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}
                </p>
              </div>
            </div>
          </CardContent>
        </Card>
- 
+
        {/* Quick Actions */}
        <Card className="shadow-card">
          <CardHeader className="pb-2">
