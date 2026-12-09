@@ -57,7 +57,7 @@
                  <img src={logo} alt="Faso Propre" className="w-full h-full object-cover" />
                </div>
                <h1 className="text-xl font-bold">
-                 {isInstitution ? 'Espace Institution' : 'Mon Profil'}
+                 {isInstitution ? 'Espace Institution' : 'Menu'}
                </h1>
              </div>
              <div className="flex items-center gap-2">
