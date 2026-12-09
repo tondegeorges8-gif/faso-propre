@@ -29,7 +29,7 @@ export const APP_CONFIG = {
       description: "Panier d'achat et commandes groupées."
     }] : []),
     {
-      name: "Profil",
+      name: "Menu",
       path: "/profile",
       description: "Profil utilisateur, fidélité et paramètres."
     },

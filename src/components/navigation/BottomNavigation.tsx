@@ -17,7 +17,7 @@ import { useCart } from '@/contexts/CartContext';
    { icon: Clock, label: 'Historique', path: '/reports' },
    ...(FEATURE_AVAILABILITY.fasoYaar ? [{ icon: Store, label: 'Faso Yaar', path: '/faso-yaar' }] : []),
    ...(FEATURE_AVAILABILITY.panier ? [{ icon: ShoppingCart, label: 'Panier', path: '/panier' }] : []),
-   { icon: User, label: 'Profil', path: '/profile' },
+   { icon: User, label: 'Menu', path: '/profile' },
  ];
  
  const BottomNavigation: React.FC = () => {
